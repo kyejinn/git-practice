@@ -1,5 +1,5 @@
 def calculate_shipping(amount):
-    if amount > 50000:
+    if amount >= 50000:
         return 0
     return 3000
 
